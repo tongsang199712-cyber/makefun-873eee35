@@ -31,6 +31,7 @@ def main():
     path = target_path()
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")
+    # Echo to stdout so a local run shows the entry without opening files.
     print(LINE)
     print(f"({len(LINE)} characters, written to {path})", file=sys.stderr)
     return 0
